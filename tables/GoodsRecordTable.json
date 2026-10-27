@@ -6713,10 +6713,11 @@
     "IsNew": false,
     "Attribute": 0,
     "AnimePngs": [
-      "07fukuro_vinyl"
+      "07fukuro_vinyl_v72"
     ],
     "AnimeXmls": [
-      "07fukuro_vinyl"
+      "07fukuro_vinyl_v72",
+      "07fukuro_vinyl_v72_pose01"
     ],
     "BackActionIds": null,
     "FrontActionIds": null,
@@ -9714,7 +9715,7 @@
     "Id": 352,
     "IsDebug": false,
     "IsForceNotForSale": false,
-    "IsNew": true,
+    "IsNew": false,
     "Attribute": 0,
     "AnimePngs": [
       "10hachi_niboshi_platinum"
