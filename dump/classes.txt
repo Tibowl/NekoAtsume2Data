@@ -1,5 +1,5 @@
 App.ActionOptionsExtensions
-App.Ad.AdManager
+App.Ad.AdMob
 App.Ad.AdMobConsent
 App.Ad.AdReward
 App.Ad.AdUnitId
@@ -11,6 +11,7 @@ App.Ad.MenuAds
 App.Ad.RemoteAdData
 App.Ad.RemoteAdIconRepository
 App.Ad.RemoteAdTextureCache
+App.Ad.RewardedAdSession
 App.AddLabelSelectionItem
 App.AddressabeLabelExtensions
 App.AddressableFilerUtil
@@ -101,6 +102,7 @@ App.CatVsRarePhotoRecordExtensions
 App.CharaPhotoDeleteList
 App.CharaPhotoList
 App.ClickDragEvent
+App.ClockRollbackWarningState
 App.CloseUpPhotoTargetPicker
 App.Coin
 App.CoinView
@@ -849,6 +851,9 @@ AppDebug.DebugButton
 AppDebug.DebugButtonActionMarker
 AppDebug.DebugButtonSelectionStyle
 AppDebug.DebugButtonStyle
+AppDebug.DebugCameraDataOperations
+AppDebug.DebugCameraSettingsUi
+AppDebug.DebugCameraStatistics
 AppDebug.DebugCatListViewFactory
 AppDebug.DebugClockScreen
 AppDebug.DebugConfig
@@ -866,6 +871,7 @@ AppDebug.DebugGoodsContextPanel
 AppDebug.DebugGoodsListViewFactory
 AppDebug.DebugIdText
 AppDebug.DebugInputDiagnosticsPanel
+AppDebug.DebugInstantCameraPanel
 AppDebug.DebugInvitationDataText
 AppDebug.DebugInvitationEquipmentText
 AppDebug.DebugInvitationUrl
@@ -898,6 +904,7 @@ AppDebug.DebugMenuFlyer
 AppDebug.DebugMenuGameProgress
 AppDebug.DebugMenuGift
 AppDebug.DebugMenuGoodsDamage
+AppDebug.DebugMenuHeading
 AppDebug.DebugMenuHistory
 AppDebug.DebugMenuIap
 AppDebug.DebugMenuInventory
@@ -934,6 +941,7 @@ AppDebug.DebugMenuTutorial
 AppDebug.DebugMenuUnityScene
 AppDebug.DebugMenuUserFile
 AppDebug.DebugMenuVersion
+AppDebug.DebugMenuVisibilityScope
 AppDebug.DebugMenuWallpaper
 AppDebug.DebugMenuWeather
 AppDebug.DebugMetrics
@@ -959,13 +967,18 @@ AppDebug.DebugSaveUndo
 AppDebug.DebugSealDetailModalView
 AppDebug.DebugSealListCell
 AppDebug.DebugSealListPanel
+AppDebug.DebugServerTimeControls
 AppDebug.DebugServerTimeScreen
 AppDebug.DebugShopPanelFactory
+AppDebug.DebugTabBar
 AppDebug.DebugTapEffect
 AppDebug.DebugTimeAdvance
 AppDebug.DebugTimeEditorDialog
+AppDebug.DebugToggleStyle
+AppDebug.DebugToggleVisibility
 AppDebug.DebugTravelDataPanel
 AppDebug.DebugTravelFavorites
+AppDebug.DebugUiGroupVisibility
 AppDebug.DebugUtil
 AppDebug.DebugWeatherListViewFactory
 AppDebug.DebugYardExtensions.DebugYardExtensions
