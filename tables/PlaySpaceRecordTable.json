@@ -15691,6 +15691,91 @@
     "MynekoSpawnBlockFlags": 0
   },
   {
+    "Id": 3540,
+    "IsDebug": false,
+    "ItemId": 354,
+    "ConflictIndices": [],
+    "ActionNames": [
+      "00kihon_nesoberi",
+      "00kihon_nesoberi",
+      "00kihon_nesoberi",
+      "00kihon_suwari",
+      "00kihon_suwari",
+      "00kihon_ammonyaite"
+    ],
+    "ActionIds": [
+      0,
+      1,
+      2,
+      0,
+      1,
+      0
+    ],
+    "ActionOptions": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ActionWeights": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      1
+    ],
+    "GoodsAnimeId": null,
+    "GoodsExchangeModuleId": null,
+    "GoodsRequiredDamages": null,
+    "ActionNames2": [
+      "00kihon_nesoberi",
+      "00kihon_nesoberi",
+      "00kihon_nesoberi",
+      "00kihon_suwari",
+      "00kihon_suwari",
+      "00kihon_ammonyaite",
+      "neko_walk"
+    ],
+    "ActionIds2": [
+      0,
+      1,
+      2,
+      0,
+      1,
+      0,
+      1
+    ],
+    "ActionOptions2": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ActionWeights2": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      3
+    ],
+    "GoodsAnimeId2": null,
+    "GoodsExchangeModuleId2": null,
+    "GoodsRequiredDamages2": null,
+    "Charm": 100,
+    "Niboshi": 100,
+    "RareMotionPermissions": 0,
+    "Z": 0.0,
+    "MynekoSpawnBlockFlags": 0
+  },
+  {
     "Id": 50000,
     "IsDebug": false,
     "ItemId": 5000,
@@ -15773,6 +15858,67 @@
     "Charm": 100,
     "Niboshi": 100,
     "RareMotionPermissions": 248,
+    "Z": 0.0,
+    "MynekoSpawnBlockFlags": 0
+  },
+  {
+    "Id": 50030,
+    "IsDebug": false,
+    "ItemId": 5003,
+    "ConflictIndices": [],
+    "ActionNames": [
+      "00kihon_nesoberi",
+      "00kihon_nesoberi",
+      "00kihon_nesoberi",
+      "00kihon_suwari",
+      "00kihon_suwari",
+      "00kihon_tachi",
+      "00kihon_tachi",
+      "00kihon_ammonyaite"
+    ],
+    "ActionIds": [
+      0,
+      1,
+      2,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "ActionOptions": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ActionWeights": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      2
+    ],
+    "GoodsAnimeId": null,
+    "GoodsExchangeModuleId": null,
+    "GoodsRequiredDamages": null,
+    "ActionNames2": null,
+    "ActionIds2": null,
+    "ActionOptions2": [],
+    "ActionWeights2": null,
+    "GoodsAnimeId2": null,
+    "GoodsExchangeModuleId2": null,
+    "GoodsRequiredDamages2": null,
+    "Charm": 100,
+    "Niboshi": 100,
+    "RareMotionPermissions": 0,
     "Z": 0.0,
     "MynekoSpawnBlockFlags": 0
   }

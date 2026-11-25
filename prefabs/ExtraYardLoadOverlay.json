@@ -1,0 +1,99 @@
+{
+  "nodes": [
+    {
+      "name": "ExtraYardLoadOverlay",
+      "children": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "Background"
+    },
+    {
+      "name": "LoadEffect",
+      "children": [
+        3,
+        5
+      ]
+    },
+    {
+      "name": "Ground",
+      "children": [
+        4
+      ]
+    },
+    {
+      "name": "CatImage"
+    },
+    {
+      "name": "SafeArea",
+      "children": [
+        6
+      ]
+    },
+    {
+      "name": "MainPanel",
+      "children": [
+        7,
+        8
+      ]
+    },
+    {
+      "name": "Version"
+    },
+    {
+      "name": "Title",
+      "children": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "name": "Gauge0"
+    },
+    {
+      "name": "Gauge1"
+    },
+    {
+      "name": "Gauge2"
+    },
+    {
+      "name": "Gauge3"
+    },
+    {
+      "name": "Gauge4"
+    },
+    {
+      "name": "Gauge5"
+    },
+    {
+      "name": "Gauge6"
+    },
+    {
+      "name": "Gauge7"
+    },
+    {
+      "name": "Gauge8"
+    },
+    {
+      "name": "Gauge9"
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ]
+}

@@ -10,6 +10,7 @@
   },
   "m_Name": "003_view",
   "allowedOperations": 3,
+  "resetCameraOnEnter": 0,
   "areas": [
     {
       "x": -5.19,
@@ -29,5 +30,9 @@
       "width": 35.5,
       "height": 18.9
     }
-  ]
+  ],
+  "overrideDefaultX": 0,
+  "defaultX": 0.0,
+  "overrideDefaultY": 0,
+  "defaultY": 0.0
 }
