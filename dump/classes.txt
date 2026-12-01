@@ -1,4 +1,3 @@
-App.ActionOptionsExtensions
 App.Ad.AdMob
 App.Ad.AdMobConsent
 App.Ad.AdReward
@@ -15,7 +14,6 @@ App.Ad.RewardedAdSession
 App.AddLabelSelectionItem
 App.AddressabeLabelExtensions
 App.AddressableFilerUtil
-App.AdvanceTimeLog
 App.AlbumCharaListPanel
 App.AlbumDataExtensions
 App.AlbumIdAppExtensions
@@ -44,7 +42,6 @@ App.AppUrl
 App.AppUtil
 App.AppVersion
 App.AssetAddress
-App.AsyncSemaphoreLock
 App.AtlasIdUtil
 App.Att
 App.AutoPlacement
@@ -143,19 +140,16 @@ App.ExternalShare
 App.ExtraYardAvailability
 App.ExtraYardCompanion
 App.ExtraYardDebugSetup
-App.ExtraYardDefinition
+App.ExtraYardDefinitionFactory
 App.ExtraYardInteraction
 App.ExtraYardLoadEffect
 App.ExtraYardLoadOverlay
 App.ExtraYardLoader
 App.ExtraYardMainUi
-App.ExtraYardPoint
-App.ExtraYardProgress
 App.ExtraYardProgressService
 App.ExtraYardScene
 App.ExtraYardSceneDebugArgs
 App.ExtraYardSceneDebugArgsProvider
-App.ExtraYardSettings
 App.FaceUpShot
 App.FavoritesList
 App.FeatureUnlockFlagUtil
@@ -220,7 +214,6 @@ App.GoodsSceneArgs
 App.GoodsSceneDebugArgs
 App.GoodsSceneDebugArgsProvider
 App.GoodsShopItem
-App.GoodsSlotId
 App.GoodsWarningButton
 App.GridBorder
 App.GridCell
@@ -379,7 +372,6 @@ App.NewsAdButton
 App.NewsScene
 App.NiboshiToggle
 App.NormalFishView
-App.NormalYardSettings
 App.NoteCatList
 App.NoteCatListCell
 App.NoteCatListPage
@@ -387,7 +379,7 @@ App.NoteScene
 App.NoteSceneArgs
 App.NoteSceneDebugArgs
 App.NoteSceneDebugArgsProvider
-App.NtpTime
+App.NtpSourceExtensions
 App.Offscreen
 App.OkimonoCustomize
 App.OkimonoCustomizeSlot
@@ -437,12 +429,10 @@ App.PlaceConfig
 App.PlaceConfigGizmo
 App.PlaceConfigSync
 App.PlaceConfigs
-App.PlaceId
 App.PlaceTypeExtensions
 App.PlanBanefits
 App.PlatformSpriteSwitcher
 App.PlaySpaceAssetVersionResolver
-App.PlaySpaceLottery
 App.PlaySpaceRecordExtensions
 App.PlayerPrefsUtil
 App.Popup
@@ -506,14 +496,12 @@ App.RewardResetDate
 App.RichOutline
 App.RtlText
 App.RunShot
-App.SafeAreaRectConverter
 App.SafeAreaResize
 App.SampleInputAction
 App.Save.CameraPositionDataAppExtensions
 App.Save.CatBookExtensions
 App.Save.CatNoteExtensions
 App.Save.ExtraYardDataAppExtensions
-App.Save.ExtraYardStateAppExtensions
 App.Save.FoodStockRules
 App.Save.GoodsStateUtil
 App.Save.IPhotoImageParamBuilder
@@ -524,7 +512,6 @@ App.Save.LabelColor
 App.Save.LabelDataPresentation
 App.Save.LocateStatusExtensions
 App.Save.NewsDataExtensions
-App.Save.NormalYardCats
 App.Save.PhotoDataAppExtensions
 App.Save.PhotoImageParamAppExtensions
 App.Save.PhotoPartCameraAppExtensions
@@ -565,7 +552,6 @@ App.Save.SealPartDecoAppExtensions
 App.Save.SealPartPhotoAppExtensions
 App.Save.TimeDataExtensions
 App.Save.TravelDataExtensions
-App.Save.WalletProgressExtensions
 App.Save.YardStatusExtensions
 App.Save.YardStatusMapAppExtensions
 App.SaveFile
@@ -775,7 +761,6 @@ App.WallpaperTable
 App.WallpaperUnlockFlagUtil
 App.WeatherAppUtil
 App.WeatherJudge
-App.WeatherUtil
 App.Window
 App.WindowFrame
 App.WithRecordUndoAndSetDirty
@@ -785,7 +770,6 @@ App.Yard
 App.YardBg
 App.YardCamera
 App.YardCameraUtil
-App.YardCatTimingSettings
 App.YardFigurePanel
 App.YardFixedGoodsConfig
 App.YardFixedGoodsLayout
@@ -799,6 +783,7 @@ App.YardIdUtil
 App.YardInitFlagsExtensions
 App.YardInitialStateUtil
 App.YardListView
+App.YardLotteryAppExtensions
 App.YardMainUi
 App.YardNodePosition
 App.YardPhotoCamera
@@ -806,7 +791,6 @@ App.YardPlace
 App.YardPlacePositionGizmo
 App.YardPos
 App.YardProgress
-App.YardProgressSettings
 App.YardPurchaseItem
 App.YardRangeAppUtil
 App.YardRecordExtensions
@@ -852,6 +836,7 @@ AppDebug.DebugEditTransfer
 AppDebug.DebugEnumListViewFactory
 AppDebug.DebugEquipmentPartText
 AppDebug.DebugFetchTransfer
+AppDebug.DebugFilterResults
 AppDebug.DebugFirestoreCollectionNameProvider
 AppDebug.DebugFirestoreCollectionTypeExtensions
 AppDebug.DebugGoodsAssetVersionPanel
@@ -899,6 +884,7 @@ AppDebug.DebugMenuForest
 AppDebug.DebugMenuForestBgm
 AppDebug.DebugMenuGameProgress
 AppDebug.DebugMenuGift
+AppDebug.DebugMenuGoldHistory
 AppDebug.DebugMenuGoodsDamage
 AppDebug.DebugMenuHeading
 AppDebug.DebugMenuHistory
@@ -961,6 +947,7 @@ AppDebug.DebugPlayerPrefsPanel
 AppDebug.DebugPlayerPrefsUtil
 AppDebug.DebugSaveSnapshot
 AppDebug.DebugSaveUndo
+AppDebug.DebugScrollView
 AppDebug.DebugSealDecoLegacyFilterControls
 AppDebug.DebugSealDetailModalView
 AppDebug.DebugSealListCell
@@ -991,6 +978,7 @@ AppDebug.ExtraYardDebugTime
 AppDebug.Filer
 AppDebug.FirestoreDataTransferBackupResultExtensions
 AppDebug.ForestBgmDebugSettings
+AppDebug.GameDebugConfigBridge
 AppDebug.GoodsAnimeAddressChecker
 AppDebug.GoodsIdDebugExtensions
 AppDebug.GoodsSlotIdDebugExtensions
@@ -1076,6 +1064,22 @@ AppDebug.YardCtxMenuEvent
 AppDebug.YardGoodsIdDebugExtensions
 AppDebug.YardIdDebugExtensions
 AppDebug.YardRangeDebugExtensions
+AppDomain.AdvanceTimeLog
+AppDomain.CatPlaySpaceRules
+AppDomain.ExtraYardDefinition
+AppDomain.ExtraYardPoint
+AppDomain.ExtraYardProgress
+AppDomain.ExtraYardSettings
+AppDomain.ExtraYardStateAppExtensions
+AppDomain.GameDebugConfig
+AppDomain.NormalYardCats
+AppDomain.NormalYardSettings
+AppDomain.PlaySpaceLottery
+AppDomain.WalletProgressExtensions
+AppDomain.WeatherUtil
+AppDomain.YardCatTimingSettings
+AppDomain.YardProgressRules
+AppDomain.YardProgressSettings
 AppLib.AppPath
 AppLib.FastEnumUtil
 AppLib.FileReadWriteTest
@@ -1083,9 +1087,11 @@ AppLib.HttpClient
 AppLib.LocaleId
 AppLib.LocaleUtil
 AppLib.MyLoadSceneModeUtil
+AppLib.NtpClient
 AppLib.SceneLoader
 AppLib.SysLayerId
 AppLib.Transition
+AppMasterData.ActionOptionsExtensions
 AppMasterData.AlbumCapacityRules
 AppMasterData.AlbumIdExtensions
 AppMasterData.AlbumIdUtil
@@ -1104,6 +1110,7 @@ AppMasterData.GoodsCategoryUtil
 AppMasterData.GoodsIdUtil
 AppMasterData.GoodsLimits
 AppMasterData.GoodsRecord
+AppMasterData.GoodsSlotId
 AppMasterData.HelpRecord
 AppMasterData.ImmutableBuilder
 AppMasterData.LetterRecord
@@ -1114,6 +1121,7 @@ AppMasterData.MynekoPartsIdUtil
 AppMasterData.MynekoPartsRecord
 AppMasterData.MynekoPartsUtil
 AppMasterData.PhotoAuthorIdExtensios
+AppMasterData.PlaceId
 AppMasterData.PlaySpaceRecord
 AppMasterData.PlaySpaceRecordDebug
 AppMasterData.PlaySpaceVsCatRecord
@@ -1288,6 +1296,7 @@ HpLib.Extra.ActionDebouncer
 HpLib.Extra.AddressableInitializer
 HpLib.Extra.AddressableLookup
 HpLib.Extra.AddressableUtil
+HpLib.Extra.AsyncSemaphoreLock
 HpLib.Extra.CancelAndRestart
 HpLib.Extra.ComponentExtensions.ComponentExtensions
 HpLib.Extra.FileManager
@@ -1383,6 +1392,7 @@ HpLib.ResetOnPlayModeEnterAttribute
 HpLib.ResourceUtil
 HpLib.RuntimeIdGenerator
 HpLib.SafeAreaInfo
+HpLib.SafeAreaRectConverter
 HpLib.SceneLifetimeScopeProvider
 HpLib.SceneUtil
 HpLib.ScreenUnit

@@ -55,6 +55,7 @@
     "SealDecoName1054": "集中線1",
     "SealDecoName1055": "集中線2",
     "SealDecoName1056": "集中線3",
+    "SealDecoName1057": "雪山",
     "SealDecoName2001": "問號",
     "SealDecoName2002": "問號",
     "SealDecoName2003": "驚嘆號",
@@ -395,5 +396,11 @@
     "SealDecoName2338": "王冠3",
     "SealDecoName2339": "豪華王冠1",
     "SealDecoName2340": "豪華王冠2",
+    "SealDecoName2341": "雪花5",
+    "SealDecoName2342": "雪人",
+    "SealDecoName2343": "雪球",
+    "SealDecoName2344": "針葉樹",
+    "SealDecoName2345": "針織帽1",
+    "SealDecoName2346": "針織帽2",
     "SealDecoNameNone": "無"
 }

@@ -55,6 +55,7 @@
     "SealDecoName1054": "집중선1",
     "SealDecoName1055": "집중선2",
     "SealDecoName1056": "집중선3",
+    "SealDecoName1057": "눈 덮인 산",
     "SealDecoName2001": "물음표",
     "SealDecoName2002": "물음표",
     "SealDecoName2003": "느낌표",
@@ -226,7 +227,7 @@
     "SealDecoName2169": "달마 인형1",
     "SealDecoName2170": "달마 인형2",
     "SealDecoName2171": "고양이 귀 달마 인형1",
-    "SealDecoName2172": "고양이 귀 달마 인형1",
+    "SealDecoName2172": "고양이 귀 달마 인형2",
     "SealDecoName2173": "귤",
     "SealDecoName2174": "가가미모치1",
     "SealDecoName2175": "가가미모치2",
@@ -395,5 +396,11 @@
     "SealDecoName2338": "왕관3",
     "SealDecoName2339": "화려한 왕관1",
     "SealDecoName2340": "화려한 왕관2",
+    "SealDecoName2341": "눈꽃5",
+    "SealDecoName2342": "눈사람",
+    "SealDecoName2343": "눈덩이",
+    "SealDecoName2344": "침엽수",
+    "SealDecoName2345": "니트 모자1",
+    "SealDecoName2346": "니트 모자2",
     "SealDecoNameNone": "없음"
 }
