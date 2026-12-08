@@ -1,0 +1,57 @@
+{
+  "nodes": [
+    {
+      "name": "DecoFilterStatusSectionV2",
+      "children": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "name": "Heading"
+    },
+    {
+      "name": "NotOwned",
+      "children": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "NewArrival",
+      "children": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ]
+}

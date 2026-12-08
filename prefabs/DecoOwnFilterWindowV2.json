@@ -4,8 +4,7 @@
       "name": "DecoOwnFilterWindowV2",
       "children": [
         1,
-        2,
-        85
+        2
       ]
     },
     {
@@ -15,34 +14,39 @@
       "name": "Content",
       "children": [
         3,
-        45
+        44
       ]
     },
     {
       "name": "Category",
       "children": [
         4,
-        5,
-        9,
-        13,
-        17,
-        21,
-        25,
-        29,
-        33,
-        37,
-        41
+        6,
+        15
+      ]
+    },
+    {
+      "name": "Header",
+      "children": [
+        5
       ]
     },
     {
       "name": "Heading"
     },
     {
+      "name": "DecoTypes",
+      "children": [
+        7,
+        11
+      ]
+    },
+    {
       "name": "Background",
       "children": [
-        6,
-        7,
-        8
+        8,
+        9,
+        10
       ]
     },
     {
@@ -57,9 +61,9 @@
     {
       "name": "Sticker",
       "children": [
-        10,
-        11,
-        12
+        12,
+        13,
+        14
       ]
     },
     {
@@ -72,11 +76,23 @@
       "name": "Label"
     },
     {
+      "name": "Subcategories",
+      "children": [
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40
+      ]
+    },
+    {
       "name": "Symbol",
       "children": [
-        14,
-        15,
-        16
+        17,
+        18,
+        19
       ]
     },
     {
@@ -91,9 +107,9 @@
     {
       "name": "Text",
       "children": [
-        18,
-        19,
-        20
+        21,
+        22,
+        23
       ]
     },
     {
@@ -108,9 +124,9 @@
     {
       "name": "Fashion",
       "children": [
-        22,
-        23,
-        24
+        25,
+        26,
+        27
       ]
     },
     {
@@ -125,9 +141,9 @@
     {
       "name": "Plant",
       "children": [
-        26,
-        27,
-        28
+        29,
+        30,
+        31
       ]
     },
     {
@@ -142,9 +158,9 @@
     {
       "name": "Food",
       "children": [
-        30,
-        31,
-        32
+        33,
+        34,
+        35
       ]
     },
     {
@@ -159,9 +175,9 @@
     {
       "name": "Decoration",
       "children": [
-        34,
-        35,
-        36
+        37,
+        38,
+        39
       ]
     },
     {
@@ -176,26 +192,9 @@
     {
       "name": "Other",
       "children": [
-        38,
-        39,
-        40
-      ]
-    },
-    {
-      "name": "Checkbox"
-    },
-    {
-      "name": "Checkmark"
-    },
-    {
-      "name": "Label"
-    },
-    {
-      "name": "None",
-      "children": [
+        41,
         42,
-        43,
-        44
+        43
       ]
     },
     {
@@ -210,18 +209,18 @@
     {
       "name": "ThemeAndSeason",
       "children": [
+        45,
         46,
-        47,
-        51,
-        55,
-        59,
+        50,
+        54,
+        58,
+        62,
         63,
-        64,
-        68,
-        72,
-        76,
-        80,
-        84
+        67,
+        71,
+        75,
+        79,
+        83
       ]
     },
     {
@@ -230,9 +229,9 @@
     {
       "name": "None",
       "children": [
+        47,
         48,
-        49,
-        50
+        49
       ]
     },
     {
@@ -247,9 +246,9 @@
     {
       "name": "Event",
       "children": [
+        51,
         52,
-        53,
-        54
+        53
       ]
     },
     {
@@ -264,9 +263,9 @@
     {
       "name": "Celebration",
       "children": [
+        55,
         56,
-        57,
-        58
+        57
       ]
     },
     {
@@ -281,9 +280,9 @@
     {
       "name": "Scenery",
       "children": [
+        59,
         60,
-        61,
-        62
+        61
       ]
     },
     {
@@ -301,9 +300,9 @@
     {
       "name": "Seasonal",
       "children": [
+        64,
         65,
-        66,
-        67
+        66
       ]
     },
     {
@@ -318,9 +317,9 @@
     {
       "name": "Spring",
       "children": [
+        68,
         69,
-        70,
-        71
+        70
       ]
     },
     {
@@ -335,9 +334,9 @@
     {
       "name": "Summer",
       "children": [
+        72,
         73,
-        74,
-        75
+        74
       ]
     },
     {
@@ -352,9 +351,9 @@
     {
       "name": "Autumn",
       "children": [
+        76,
         77,
-        78,
-        79
+        78
       ]
     },
     {
@@ -369,9 +368,9 @@
     {
       "name": "Winter",
       "children": [
+        80,
         81,
-        82,
-        83
+        82
       ]
     },
     {
@@ -385,15 +384,6 @@
     },
     {
       "name": "ThemeAndSeasonLock"
-    },
-    {
-      "name": "Reset",
-      "children": [
-        86
-      ]
-    },
-    {
-      "name": "Label"
     }
   ],
   "scene": 0,

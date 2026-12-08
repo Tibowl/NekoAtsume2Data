@@ -42,6 +42,7 @@ App.AppUrl
 App.AppUtil
 App.AppVersion
 App.AssetAddress
+App.AssetLoadErrorPanel
 App.AtlasIdUtil
 App.Att
 App.AutoPlacement
@@ -114,8 +115,11 @@ App.DataTransferModeProvider
 App.DateTimeFormatterForJson
 App.DebugSafeAreaResolver
 App.DecoFilter
+App.DecoFilterCategorySectionV2
 App.DecoFilterModalScreenV2
 App.DecoFilterPlusV2
+App.DecoFilterStatusSectionV2
+App.DecoFilterThemeAndSeasonSectionV2
 App.DecoFilterV2
 App.DecoFilterWindowV2
 App.DecoListUi
@@ -166,6 +170,10 @@ App.FoodStockPanel
 App.FoodStockPanelController
 App.FoodStockWindow
 App.ForestBgmConfig
+App.ForestPondOperations
+App.ForestPondPrizeTable
+App.ForestPondVerificationPage
+App.ForestPondVerificationSession
 App.FsmStateHandle
 App.GameInit
 App.GameNekonoteState
@@ -260,6 +268,7 @@ App.ImageUtil
 App.InitialTutorialProgressExtensions
 App.InputFieldExtensions.InputFieldExtensions
 App.InputFieldUtil
+App.InspectResultUtil
 App.InvitationAspectLayout
 App.InvitationDataFactory
 App.InvitationExport
@@ -290,6 +299,8 @@ App.LayerListHandle
 App.LayoutGroupUtil
 App.LetterRewardIdExtensions
 App.LoadEffect
+App.LoadPolicyUtil
+App.LoadResultExtensions
 App.LoadingPanel
 App.LoadingScene
 App.LocStrFactory
@@ -556,6 +567,7 @@ App.Save.YardStatusExtensions
 App.Save.YardStatusMapAppExtensions
 App.SaveFile
 App.SaveFileUtil
+App.SavePolicyUtil
 App.SaveResultExtensions
 App.SaveSlotController
 App.SaveSlotStatusUtil
@@ -565,7 +577,6 @@ App.ScrollRectExtensions
 App.ScrollView
 App.ScrollbarChecker
 App.SealAlbumIdExtensions
-App.SealBookFile
 App.SealBookHelpUi
 App.SealBookMainUi
 App.SealBookScene
@@ -824,17 +835,20 @@ AppDebug.DebugCameraSettingsUi
 AppDebug.DebugCameraStatistics
 AppDebug.DebugCatListViewFactory
 AppDebug.DebugCatMultiSelectPanel
+AppDebug.DebugCatPlacementContent
 AppDebug.DebugCatSelectionModel
 AppDebug.DebugCatStatusData
 AppDebug.DebugCatStatusPanel
 AppDebug.DebugClockScreen
 AppDebug.DebugConfig
+AppDebug.DebugCurrencyIcons
 AppDebug.DebugDataTransferVersionExtensions
 AppDebug.DebugDecoFilterControlsV2
 AppDebug.DebugDialog
 AppDebug.DebugEditTransfer
 AppDebug.DebugEnumListViewFactory
 AppDebug.DebugEquipmentPartText
+AppDebug.DebugExternalSaveSlots
 AppDebug.DebugFetchTransfer
 AppDebug.DebugFilterResults
 AppDebug.DebugFirestoreCollectionNameProvider
@@ -878,10 +892,12 @@ AppDebug.DebugMenuConfig
 AppDebug.DebugMenuDataTransfer
 AppDebug.DebugMenuDisplayInfo
 AppDebug.DebugMenuEffect
+AppDebug.DebugMenuExternalSaveSlot
 AppDebug.DebugMenuFlag
 AppDebug.DebugMenuFlyer
 AppDebug.DebugMenuForest
 AppDebug.DebugMenuForestBgm
+AppDebug.DebugMenuForestPond
 AppDebug.DebugMenuGameProgress
 AppDebug.DebugMenuGift
 AppDebug.DebugMenuGoldHistory
@@ -892,6 +908,7 @@ AppDebug.DebugMenuIap
 AppDebug.DebugMenuInventory
 AppDebug.DebugMenuLanguage
 AppDebug.DebugMenuLayout
+AppDebug.DebugMenuMasterData
 AppDebug.DebugMenuMemoryInfo
 AppDebug.DebugMenuMikadukiPowder
 AppDebug.DebugMenuMoney
@@ -945,8 +962,7 @@ AppDebug.DebugPlaySpaceListViewFactory
 AppDebug.DebugPlayerPrefsDumper
 AppDebug.DebugPlayerPrefsPanel
 AppDebug.DebugPlayerPrefsUtil
-AppDebug.DebugSaveSnapshot
-AppDebug.DebugSaveUndo
+AppDebug.DebugSaveVerification
 AppDebug.DebugScrollView
 AppDebug.DebugSealDecoLegacyFilterControls
 AppDebug.DebugSealDetailModalView
@@ -980,6 +996,7 @@ AppDebug.FirestoreDataTransferBackupResultExtensions
 AppDebug.ForestBgmDebugSettings
 AppDebug.GameDebugConfigBridge
 AppDebug.GoodsAnimeAddressChecker
+AppDebug.GoodsFilterTestData
 AppDebug.GoodsIdDebugExtensions
 AppDebug.GoodsSlotIdDebugExtensions
 AppDebug.GoodsStateDebugExtensions
@@ -993,6 +1010,7 @@ AppDebug.LogEntry
 AppDebug.LogListRowView
 AppDebug.LogListView
 AppDebug.LogTypeExtensions.LogTypeExtensions
+AppDebug.MasterDataView
 AppDebug.MyInputDebugInfo
 AppDebug.MynekoParamDebugPanel
 AppDebug.MynekoPartsIdDebugExtensions
@@ -1006,6 +1024,7 @@ AppDebug.RuntimeHierarchyDumper
 AppDebug.RuntimeNameCheck
 AppDebug.SaveDataDebugFormatter
 AppDebug.SavedDummyTime
+AppDebug.SealDecoFilterTestData
 AppDebug.TestBg
 AppDebug.TestBgAndGoods
 AppDebug.TestBgScroll
@@ -1071,6 +1090,9 @@ AppDomain.ExtraYardPoint
 AppDomain.ExtraYardProgress
 AppDomain.ExtraYardSettings
 AppDomain.ExtraYardStateAppExtensions
+AppDomain.ForestPondDepositResult
+AppDomain.ForestPondLottery
+AppDomain.ForestPondPrizeEntry
 AppDomain.GameDebugConfig
 AppDomain.NormalYardCats
 AppDomain.NormalYardSettings
@@ -1084,6 +1106,7 @@ AppLib.AppPath
 AppLib.FastEnumUtil
 AppLib.FileReadWriteTest
 AppLib.HttpClient
+AppLib.ISceneFadeInPreparation
 AppLib.LocaleId
 AppLib.LocaleUtil
 AppLib.MyLoadSceneModeUtil
@@ -1106,6 +1129,7 @@ AppMasterData.CatVsRarePhotoRecord
 AppMasterData.DatabaseBuilder
 AppMasterData.DogRecord
 AppMasterData.FoodRecord
+AppMasterData.ForestPondPrizeRecord
 AppMasterData.GoodsCategoryUtil
 AppMasterData.GoodsIdUtil
 AppMasterData.GoodsLimits
@@ -1136,6 +1160,7 @@ AppMasterData.Tables.CatVsFoodRecordTable
 AppMasterData.Tables.CatVsRarePhotoRecordTable
 AppMasterData.Tables.DogRecordTable
 AppMasterData.Tables.FoodRecordTable
+AppMasterData.Tables.ForestPondPrizeRecordTable
 AppMasterData.Tables.GoodsRecordTable
 AppMasterData.Tables.HelpRecordTable
 AppMasterData.Tables.LetterRecordTable
@@ -1163,6 +1188,9 @@ AppSaveData.CatStatusMap
 AppSaveData.ExtraYardData
 AppSaveData.ExtraYardState
 AppSaveData.FavoriteResultExtensions
+AppSaveData.ForestPondGift
+AppSaveData.ForestPondPrize
+AppSaveData.ForestPondState
 AppSaveData.GameProgessIdExtensions
 AppSaveData.GameProgress
 AppSaveData.Gift

@@ -74,7 +74,7 @@
     "Silver": 420,
     "Gold": -1,
     "Category": 0,
-    "Theme": 0,
+    "Theme": 3,
     "Season": 0
   },
   {
@@ -87,7 +87,7 @@
     "Silver": 420,
     "Gold": -1,
     "Category": 0,
-    "Theme": 0,
+    "Theme": 3,
     "Season": 0
   },
   {
@@ -542,7 +542,7 @@
     "Silver": 300,
     "Gold": -1,
     "Category": 0,
-    "Theme": 0,
+    "Theme": 3,
     "Season": 1
   },
   {
@@ -594,7 +594,7 @@
     "Silver": 300,
     "Gold": -1,
     "Category": 0,
-    "Theme": 0,
+    "Theme": 1,
     "Season": 0
   },
   {
@@ -731,7 +731,7 @@
     "Id": 1057,
     "IsDebug": false,
     "IsForceNotForSale": false,
-    "IsNew": true,
+    "IsNew": false,
     "DecoTypeInt": 1,
     "DisplayOrder": 1057,
     "Silver": 420,
@@ -1699,7 +1699,7 @@
     "Silver": 140,
     "Gold": -1,
     "Category": 1,
-    "Theme": 0,
+    "Theme": 1,
     "Season": 2
   },
   {
@@ -1712,7 +1712,7 @@
     "Silver": 140,
     "Gold": -1,
     "Category": 1,
-    "Theme": 0,
+    "Theme": 1,
     "Season": 2
   },
   {
@@ -1725,7 +1725,7 @@
     "Silver": 140,
     "Gold": -1,
     "Category": 1,
-    "Theme": 0,
+    "Theme": 1,
     "Season": 2
   },
   {
@@ -1738,7 +1738,7 @@
     "Silver": 140,
     "Gold": -1,
     "Category": 1,
-    "Theme": 0,
+    "Theme": 1,
     "Season": 2
   },
   {
@@ -1751,7 +1751,7 @@
     "Silver": 140,
     "Gold": -1,
     "Category": 1,
-    "Theme": 0,
+    "Theme": 1,
     "Season": 2
   },
   {
@@ -1764,7 +1764,7 @@
     "Silver": 140,
     "Gold": -1,
     "Category": 1,
-    "Theme": 0,
+    "Theme": 1,
     "Season": 2
   },
   {
@@ -1777,7 +1777,7 @@
     "Silver": 140,
     "Gold": -1,
     "Category": 1,
-    "Theme": 0,
+    "Theme": 1,
     "Season": 2
   },
   {
@@ -1790,7 +1790,7 @@
     "Silver": 140,
     "Gold": -1,
     "Category": 1,
-    "Theme": 0,
+    "Theme": 1,
     "Season": 2
   },
   {
@@ -1803,7 +1803,7 @@
     "Silver": 140,
     "Gold": -1,
     "Category": 1,
-    "Theme": 0,
+    "Theme": 1,
     "Season": 2
   },
   {
@@ -1816,7 +1816,7 @@
     "Silver": 140,
     "Gold": -1,
     "Category": 1,
-    "Theme": 0,
+    "Theme": 1,
     "Season": 2
   },
   {
@@ -1829,7 +1829,7 @@
     "Silver": 140,
     "Gold": -1,
     "Category": 1,
-    "Theme": 0,
+    "Theme": 1,
     "Season": 2
   },
   {
@@ -1842,7 +1842,7 @@
     "Silver": 140,
     "Gold": -1,
     "Category": 1,
-    "Theme": 0,
+    "Theme": 1,
     "Season": 2
   },
   {
@@ -3544,7 +3544,7 @@
     "DisplayOrder": 2303,
     "Silver": 200,
     "Gold": -1,
-    "Category": 1,
+    "Category": 3,
     "Theme": 2,
     "Season": 1
   },
@@ -3557,7 +3557,7 @@
     "DisplayOrder": 2304,
     "Silver": 200,
     "Gold": -1,
-    "Category": 1,
+    "Category": 3,
     "Theme": 2,
     "Season": 1
   },
@@ -3908,7 +3908,7 @@
     "DisplayOrder": 2254,
     "Silver": 140,
     "Gold": -1,
-    "Category": 2,
+    "Category": 1,
     "Theme": 2,
     "Season": 1
   },
@@ -3921,7 +3921,7 @@
     "DisplayOrder": 2255,
     "Silver": 140,
     "Gold": -1,
-    "Category": 2,
+    "Category": 1,
     "Theme": 2,
     "Season": 1
   },
@@ -3934,7 +3934,7 @@
     "DisplayOrder": 2256,
     "Silver": 140,
     "Gold": -1,
-    "Category": 2,
+    "Category": 1,
     "Theme": 2,
     "Season": 1
   },
@@ -3947,7 +3947,7 @@
     "DisplayOrder": 2257,
     "Silver": 200,
     "Gold": -1,
-    "Category": 2,
+    "Category": 1,
     "Theme": 2,
     "Season": 1
   },
@@ -5015,7 +5015,7 @@
     "Gold": -1,
     "Category": 2,
     "Theme": 2,
-    "Season": 0
+    "Season": 3
   },
   {
     "Id": 2330,
@@ -5028,7 +5028,7 @@
     "Gold": -1,
     "Category": 2,
     "Theme": 2,
-    "Season": 0
+    "Season": 3
   },
   {
     "Id": 2331,
@@ -5041,7 +5041,7 @@
     "Gold": -1,
     "Category": 2,
     "Theme": 2,
-    "Season": 0
+    "Season": 3
   },
   {
     "Id": 2332,
@@ -5053,7 +5053,7 @@
     "Silver": 140,
     "Gold": -1,
     "Category": 1,
-    "Theme": 2,
+    "Theme": 0,
     "Season": 0
   },
   {
@@ -5164,7 +5164,7 @@
     "Id": 2341,
     "IsDebug": false,
     "IsForceNotForSale": false,
-    "IsNew": true,
+    "IsNew": false,
     "DecoTypeInt": 2,
     "DisplayOrder": 2067,
     "Silver": 80,
@@ -5177,7 +5177,7 @@
     "Id": 2342,
     "IsDebug": false,
     "IsForceNotForSale": false,
-    "IsNew": true,
+    "IsNew": false,
     "DecoTypeInt": 2,
     "DisplayOrder": 2287,
     "Silver": 200,
@@ -5190,7 +5190,7 @@
     "Id": 2343,
     "IsDebug": false,
     "IsForceNotForSale": false,
-    "IsNew": true,
+    "IsNew": false,
     "DecoTypeInt": 2,
     "DisplayOrder": 2288,
     "Silver": 80,
@@ -5203,12 +5203,12 @@
     "Id": 2344,
     "IsDebug": false,
     "IsForceNotForSale": false,
-    "IsNew": true,
+    "IsNew": false,
     "DecoTypeInt": 2,
     "DisplayOrder": 2191,
     "Silver": 140,
     "Gold": -1,
-    "Category": 1,
+    "Category": 3,
     "Theme": 0,
     "Season": 4
   },
@@ -5216,7 +5216,7 @@
     "Id": 2345,
     "IsDebug": false,
     "IsForceNotForSale": false,
-    "IsNew": true,
+    "IsNew": false,
     "DecoTypeInt": 2,
     "DisplayOrder": 2135,
     "Silver": -1,
@@ -5229,7 +5229,7 @@
     "Id": 2346,
     "IsDebug": false,
     "IsForceNotForSale": false,
-    "IsNew": true,
+    "IsNew": false,
     "DecoTypeInt": 2,
     "DisplayOrder": 2136,
     "Silver": -1,

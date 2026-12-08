@@ -1,0 +1,397 @@
+{
+  "nodes": [
+    {
+      "name": "DecoStickerFilterWindowV2",
+      "children": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "Title"
+    },
+    {
+      "name": "Content",
+      "children": [
+        3,
+        44
+      ]
+    },
+    {
+      "name": "Category",
+      "children": [
+        4,
+        6,
+        15
+      ]
+    },
+    {
+      "name": "Header",
+      "children": [
+        5
+      ]
+    },
+    {
+      "name": "Heading"
+    },
+    {
+      "name": "DecoTypes",
+      "children": [
+        7,
+        11
+      ]
+    },
+    {
+      "name": "Background",
+      "children": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "Sticker",
+      "children": [
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "Subcategories",
+      "children": [
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40
+      ]
+    },
+    {
+      "name": "Symbol",
+      "children": [
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "Text",
+      "children": [
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "Fashion",
+      "children": [
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "Plant",
+      "children": [
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "Food",
+      "children": [
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "Decoration",
+      "children": [
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "Other",
+      "children": [
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "ThemeAndSeason",
+      "children": [
+        45,
+        46,
+        50,
+        54,
+        58,
+        62,
+        63,
+        67,
+        71,
+        75,
+        79,
+        83
+      ]
+    },
+    {
+      "name": "Heading"
+    },
+    {
+      "name": "None",
+      "children": [
+        47,
+        48,
+        49
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "Event",
+      "children": [
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "Celebration",
+      "children": [
+        55,
+        56,
+        57
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "Scenery",
+      "children": [
+        59,
+        60,
+        61
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "Separator"
+    },
+    {
+      "name": "Seasonal",
+      "children": [
+        64,
+        65,
+        66
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "Spring",
+      "children": [
+        68,
+        69,
+        70
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "Summer",
+      "children": [
+        72,
+        73,
+        74
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "Autumn",
+      "children": [
+        76,
+        77,
+        78
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "Winter",
+      "children": [
+        80,
+        81,
+        82
+      ]
+    },
+    {
+      "name": "Checkbox"
+    },
+    {
+      "name": "Checkmark"
+    },
+    {
+      "name": "Label"
+    },
+    {
+      "name": "ThemeAndSeasonLock"
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ]
+}
